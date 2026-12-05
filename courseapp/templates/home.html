@@ -1,0 +1,15 @@
+<h1>Course Registration Details</h1>
+<table border="1" cellpadding="10">
+<tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Duration</th><th>Date</th><th>Fees</th></tr>
+{% for s in students %}
+<tr>
+<td>{{ s.reg_id }}</td>
+<td>{{ s.student_name }}</td>
+<td>{{ s.student_email }}</td>
+<td>{{ s.course_name }}</td>
+<td>{{ s.course_duration }}</td>
+<td>{{ s.registration_date }}</td>
+<td>{{ s.fees_paid }}</td>
+</tr>
+{% endfor %}
+</table>
