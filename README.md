@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 07/12/2026
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
@@ -30,11 +30,16 @@ Apply the migration files of the created app to the database
 ### STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
-## PROGRAM
+## PROGRAM:
+<img width="1064" height="481" alt="Screenshot 2026-12-07 085836" src="https://github.com/user-attachments/assets/c5391f5f-a2dc-4f5e-b65c-1ef0ed658d49" />
 
 
 
-## OUTPUT
+
+
+## OUTPUT:
+<img width="872" height="307" alt="Screenshot 2026-12-05 232457" src="https://github.com/user-attachments/assets/06be6ab0-b5af-429b-a37b-5f4481c05d60" />
+
 
 
 
