@@ -1,13 +1,13 @@
 from django.db import models
 
 class CourseRegistration(models.Model):
-    reg_id = models.AutoField(primary_key=True)
+    reg_id = models.AutoField(primary_key=True)  # PRIMARY KEY
     student_name = models.CharField(max_length=100)
-    student_email = models.EmailField()
+    email = models.EmailField()
+    phone = models.CharField(max_length=15)
     course_name = models.CharField(max_length=100)
-    course_duration = models.CharField(max_length=50)
-    registration_date = models.DateField()
-    fees_paid = models.IntegerField()
+    department = models.CharField(max_length=100)
+    year = models.IntegerField()
 
     def __str__(self):
-        return self.student_name
+        return f"{self.reg_id} - {self.student_name}"
