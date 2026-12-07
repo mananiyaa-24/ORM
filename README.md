@@ -31,14 +31,16 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM:
-<img width="1064" height="481" alt="Screenshot 2026-12-07 085836" src="https://github.com/user-attachments/assets/c5391f5f-a2dc-4f5e-b65c-1ef0ed658d49" />
+<img width="1038" height="454" alt="Screenshot 2026-12-07 212550" src="https://github.com/user-attachments/assets/c1f69474-f524-4a36-ad79-369b5dec2204" />
+
 
 
 
 
 
 ## OUTPUT:
-<img width="872" height="307" alt="Screenshot 2026-12-05 232457" src="https://github.com/user-attachments/assets/06be6ab0-b5af-429b-a37b-5f4481c05d60" />
+
+<img width="1022" height="785" alt="Screenshot 2026-12-07 212002" src="https://github.com/user-attachments/assets/c381beaf-2f26-4e03-b723-1e3b5845b068" />
 
 
 
